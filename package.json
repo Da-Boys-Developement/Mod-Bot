@@ -1,16 +1,20 @@
 {
-  "name": "community-management-helper",
+  "name": "mod-bot",
   "version": "0.0.0",
   "private": true,
   "scripts": {
     "deploy": "wrangler deploy",
     "dev": "wrangler dev",
     "start": "wrangler dev",
-    "test": "vitest"
+    "register": "node --env-file=.env src/register.js",
+    "track": "npx wrangler tail"
   },
   "devDependencies": {
     "@cloudflare/vitest-pool-workers": "^0.12.4",
     "vitest": "~3.2.0",
     "wrangler": "^4.93.1"
+  },
+  "dependencies": {
+    "discord-hono": "^0.21.2"
   }
 }
